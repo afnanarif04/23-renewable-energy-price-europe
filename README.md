@@ -1,5 +1,4 @@
-# Replication Package
-## Merit-Order Effect of Renewable Energy on European Wholesale Electricity Prices
+# Merit-Order Effect of Renewable Energy on European Wholesale Electricity Prices
 
 ## Overview
 
