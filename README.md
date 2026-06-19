@@ -1,4 +1,4 @@
-# Merit-Order Effect of Renewable Energy on European Wholesale Electricity Prices
+# Replication data for: Does Renewable Energy Reduce Wholesale Electricity Prices? A panel of 28 European countries, 2015-2024
 
 ## Overview
 
